@@ -1,7 +1,15 @@
 {
   "projects": [
-        {
-      "Job_title":"Shopify Theme Customization & Launch (10 Days)",
+    {
+      "Job_title": "Decanter: Shopify Store Rebuild & Ongoing Improvements",
+      "Store": "decanter.fi",
+      "Industry": "Kitchenware and wine accessories",
+      "Client_review": "",
+      "My_role": "Shopify developer",
+      "Project_description": "I rebuilt Decanter's Shopify store to make a large catalogue easier to browse and everyday updates easier for the team. The work covered 150 collection templates, 11 pages, improved search and filters, clearer product details, editable badges, store availability and cart improvements. After launch, I refined image loading, reviews and mobile layouts. The refreshed store gives shoppers clearer buying information and the merchant more control over content. I continue to support the store with fixes and improvements."
+    },
+    {
+      "Job_title": "Shopify Theme Customization & Launch (10 Days)",
       "Store": "gladysbooksandwine.com",
       "Industry": "Community-driven lifestyle branding",
       "Client_review": "Janne is a pleasure to work with! He’s thorough, accessible, and solution-oriented.",
@@ -16,7 +24,15 @@
       "My_role": "Shopify Store Developer and Customization Expert",
       "Project_description": "Upgraded Medik8 Cyprus to Theme v2.1.1: built a staging store, created metaobject definitions, and migrated 1,000 metaobjects with Matrixify, added custom Liquid fixes (recommendations, country selector, header), and launched live with zero downtime."
     },
-       {
+    {
+      "Job_title": "Scented Helsinki: Standalone Shopify Store Build & Launch",
+      "Store": "scentedhelsinki.com",
+      "Industry": "Fragrance",
+      "Client_review": "",
+      "My_role": "Shopify developer",
+      "Project_description": "Scented Helsinki needed its own Shopify store after sharing a storefront with another brand. I built the standalone store, prepared and checked the product catalogue, connected its own domain and supported the launch. I also improved the display of Judge.me ratings and review counts, and added automatic preorder behaviour that returns to the normal out-of-stock state when preorder conditions no longer apply. The brand now has a live storefront of its own, with clear product information and buying options for fragrance shoppers."
+    },
+    {
       "Job_title": "Toddies Kidswear – Shopify Store Launch",
       "Store": "wearetoddies.com",
       "Industry": "Fashion",
@@ -79,7 +95,6 @@
       "Client_review": "",
       "My_role": "Shopify Store Developer and Customization Expert",
       "Project_description": "The Helsinki Fashion Shopify Shop is built on a customized premium theme. The online store features include, but are not limited to: Image Hotspots to cross-sell products. Mega Menus for product accessibility. Filters with multiple options to increase conversions and revenue."
-      
     },
     {
       "Job_title": "mamaswildchild.com.au Shopify Shop",
@@ -114,13 +129,13 @@
     }
   ],
   "reviews": [
-            {
+    {
       "job_title": "Senior Shopify Developer Needed for Ongoing Fixes & Support",
       "review": "Great experience working with Janne. He quickly fixed several ongoing issues on our Shopify store and communicated clearly throughout the project. Very knowledgeable and easy to work with. Highly recommend.",
       "reviewer_job_title": "Merchant",
       "date": "2026-05-14"
     },
-        {
+    {
       "job_title": "Espresso Momenti Shopify store creation",
       "review": "Working with Janne is an absolute gift. He is an incredibly skilled Shopify developer and an organized, thoughtful, and patient teacher who genuinely wants you to succeed. He builds with excellence while guiding you through the backend so you feel confident moving forward. His work is consistently high-quality, detail-oriented, and delivered with precision and efficiency. He also brings valuable business insight when invited, which is a rare and appreciated bonus. Beyond his skillset, he’s simply a wonderful human - kind, professional, funny, and easy to work with. I can’t recommend him highly enough. Thank you, Janne!",
       "reviewer_job_title": "Merchant",
@@ -132,7 +147,6 @@
       "reviewer_job_title": "Agency owner",
       "date": "2025-10-08"
     },
-    
     {
       "job_title": "Shopify Store Build & Theme Customization",
       "review": "Janne is very nice to work with. He has a clear understanding of Shopify and is very helpful and correct in implementing all feedback. It was great to work with him, and if you need a full store, I highly recommend Janne.",
@@ -198,7 +212,6 @@
       "review": "Janne was very communicative and worked hard to resolve issue in a timely manner.",
       "reviewer_job_title": "Merchant",
       "date": "2021-10-27"
-      
     },
     {
       "job_title": "Shopify customization",
@@ -223,7 +236,6 @@
       "review": "Janne met all of our requirements for this Shopify project, and provided expert guidance and advice about how to go about completing it in time given our needs. Thanks, Janne!",
       "reviewer_job_title": "Digital Marketing Specialist",
       "date": "2022-03-23"
-
     },
     {
       "job_title": "I need a shopify expert",
@@ -305,43 +317,43 @@
     },
     {
       "job_title": "Shopify Management and Support",
-      "review":  "Janne was great to work with. He always provided great suggestions and is just a pleasure to work with." ,
+      "review": "Janne was great to work with. He always provided great suggestions and is just a pleasure to work with.",
       "reviewer_job_title": "Marketing Agency Founder",
       "date": "2023-09-08"
     },
     {
       "job_title": "Add Custom JavaScript Functionality to Shopify Website",
-      "review":  "I am a skilled developer myself, so trust me when I say that Janne is the REAL DEAL. He is my go to guy when I am facing challenges that go beyond my skillset. On this particular project, he helped me to build out a few highly custom JavaScript features for an established Shopify store. His work was delivered on time and flawless. He also brings a refreshing positive energy to every project while thoroughly understanding your needs and offering excellent communication throughout. I am so happy to have connected with Janne and I give him my highest recommendation. I will definitely be calling on him again in the future!",
+      "review": "I am a skilled developer myself, so trust me when I say that Janne is the REAL DEAL. He is my go to guy when I am facing challenges that go beyond my skillset. On this particular project, he helped me to build out a few highly custom JavaScript features for an established Shopify store. His work was delivered on time and flawless. He also brings a refreshing positive energy to every project while thoroughly understanding your needs and offering excellent communication throughout. I am so happy to have connected with Janne and I give him my highest recommendation. I will definitely be calling on him again in the future!",
       "reviewer_job_title": "Lead Developer",
       "date": "2024-01-29"
     },
     {
       "job_title": "Need help with Shopify template, photo sizes, menu design",
-      "review":  "My experience with Janne has been the best experience I've had with hiring someone in this fashion. We had a work around for an issue with our Shopify store that a previous Upwork hire set up for us. Janne was able to suggest and implement a much more eloquent, easier to use, and faster solution to the same problem. Each subsequent task that we asked Janne to help with was completed in a timely manner. Janne was very helpful is setting us up for future success. He took the time via more than one video meeting to make sure we were properly informed on how best to use our new Shopify theme features. Janne also suggested some additional improvements to our theme that helped set our store for success, and again helped us understand how to use these features. If you need help with your Shopify store, I highly recommend hiring Janne.",
+      "review": "My experience with Janne has been the best experience I've had with hiring someone in this fashion. We had a work around for an issue with our Shopify store that a previous Upwork hire set up for us. Janne was able to suggest and implement a much more eloquent, easier to use, and faster solution to the same problem. Each subsequent task that we asked Janne to help with was completed in a timely manner. Janne was very helpful is setting us up for future success. He took the time via more than one video meeting to make sure we were properly informed on how best to use our new Shopify theme features. Janne also suggested some additional improvements to our theme that helped set our store for success, and again helped us understand how to use these features. If you need help with your Shopify store, I highly recommend hiring Janne.",
       "reviewer_job_title": "Business Owner",
       "date": "2024-02-02"
     },
     {
       "job_title": "Shopify Expert and Frontend developer",
-      "review":  "Janne has helped a lot with our Shopify shop. Our shop was not so easy to make, because it's conneted with an other shop and there are various things what should function together and in sync. Janne has solved all our problemems and it's great to have this kind of an expert who can all the time be helpful and help also with difficult programming as well as e.g. with e-mail marketing and 'easier' matters. We are happy to have Janne on our team. I can be in touch every time I need help. He is also very good at teaching. I have all the tips on how to do things myself, so I've learned a lot - he has even sent me videos on how to do something if I haven't found a solution myself. We can very warmly recommend Janne for the maintenance, programming and problem solving of the online store.",
+      "review": "Janne has helped a lot with our Shopify shop. Our shop was not so easy to make, because it's conneted with an other shop and there are various things what should function together and in sync. Janne has solved all our problemems and it's great to have this kind of an expert who can all the time be helpful and help also with difficult programming as well as e.g. with e-mail marketing and 'easier' matters. We are happy to have Janne on our team. I can be in touch every time I need help. He is also very good at teaching. I have all the tips on how to do things myself, so I've learned a lot - he has even sent me videos on how to do something if I haven't found a solution myself. We can very warmly recommend Janne for the maintenance, programming and problem solving of the online store.",
       "reviewer_job_title": "Business Owner",
       "date": "2024-03-27"
     },
     {
       "job_title": "Backend Developer and Server Development",
-      "review":  "Janne was such a pleasure to work with!  Janne worked patiently with us - we were slow to respond at times.  But he stayed patient and was fabulous from beginning to end. His research was overboard when we needed solutions for unique issues. Top notch all the way around.",
+      "review": "Janne was such a pleasure to work with!  Janne worked patiently with us - we were slow to respond at times.  But he stayed patient and was fabulous from beginning to end. His research was overboard when we needed solutions for unique issues. Top notch all the way around.",
       "reviewer_job_title": "Marketing Agency Founder",
       "date": "2024-03-27"
     },
     {
       "job_title": "Shopify Developer Needed for Landing Page Optimization",
-      "review":  "Janne was outstanding! Not only did he quickly find and implement a solution, but he also created a video walkthrough to ensure I fully understood the fix. He's now my go-to expert for all Shopify development needs. Highly recommended!",
+      "review": "Janne was outstanding! Not only did he quickly find and implement a solution, but he also created a video walkthrough to ensure I fully understood the fix. He's now my go-to expert for all Shopify development needs. Highly recommended!",
       "reviewer_job_title": "Merchant",
       "date": "2024-04-01"
     },
     {
       "job_title": "Startup fashion company needs web developer to create a boutique-like e-commerce website",
-      "review":  "Janne was so great to work with! He diligently and patiently worked with me to set up my business website and customize it the way I wanted. He's highly responsive, did all the research, came to me with options and solutions, and advised me on what was needed to keep my website backed up and secure. Janne will always be my #1 go to for my website needs. I highly recommend working with him. 10/10!",
+      "review": "Janne was so great to work with! He diligently and patiently worked with me to set up my business website and customize it the way I wanted. He's highly responsive, did all the research, came to me with options and solutions, and advised me on what was needed to keep my website backed up and secure. Janne will always be my #1 go to for my website needs. I highly recommend working with him. 10/10!",
       "reviewer_job_title": "Merchant",
       "date": "2024-04-19"
     },
@@ -360,10 +372,10 @@
   ],
   "profile": {
     "heading": "Shopify Developer | Shopify Expert | 40+ 5-Star Reviews",
-    "description": "Are you struggling to make your Shopify theme truly match your business needs—not just \\\"good enough,\\\" but exactly right?\n\nI specialize in Shopify theme customization and development, building high-performing, conversion-focused stores with clean, scalable code. I fix what apps can’t, and I turn rigid themes into flexible systems your team can actually use.\n\nWhat I do:\n• Custom Liquid sections & blocks (schema-driven, fully editable in theme editor)\n• Theme customization (Liquid, CSS, JavaScript)\n• App integrations & troubleshooting (Klaviyo, Judge.me, subscriptions, etc.)\n• Page speed & Core Web Vitals optimization\n• Technical SEO (structured data, indexing fixes, redirects)\n• Store builds & migrations\n• Conversion-focused landing pages & product pages\n• AI-assisted features (chatbots, smart search, product recommendations)\n• AI-powered content workflows (product descriptions, meta, alt text at scale)\n\nResults you can expect:\n• A store tailored exactly to your business requirements\n• Clean, maintainable code (no \\\"quick fixes\\\" that break later)\n• Faster performance and better user experience\n• Features that work reliably without bloating your store\n\nWe’re a good fit if:\n• Your theme doesn’t do what you need\n• Apps are slowing down or complicating your store\n• You want custom functionality without performance trade-offs\n• You need someone who understands both business and technical side\n\nHow I work:\nYou work directly with me—the person doing the development. No layers, no miscommunication.\n\nI focus on:\n• Clear scope and realistic expectations\n• Solutions that last (not temporary patches)\n• Keeping things simple and manageable for you on the backend\n\nWith 20+ years in IT and a strong focus on Shopify, I’ve worked with 50+ stores, helping merchants improve performance, flexibility, and conversions.\n\nCertified Shopify Partner\nLiquid Storefronts for Theme Developers – Verified Skill Badge",
+    "description": "I build complete Shopify stores, rebuilds, and custom themes from supplied designs, wireframes, or HTML/CSS.\n\nI also provide ongoing technical care for existing stores, including custom Liquid functionality, app and theme troubleshooting, mobile UX improvements, performance work, and production-safe fixes.\n\nYou get a polished, responsive storefront built around usability, maintainability, and commercial goals. I create flexible Online Store 2.0 sections, blocks, and templates so your team can manage content through Shopify’s theme editor after launch.\n\nI’m a Top Rated Plus Shopify developer with 70+ five-star Upwork reviews and experience across 90+ Shopify projects. I’m also a Shopify Partner with 20+ years in IT and a verified Liquid Storefronts for Theme Developers certification.\n\n— I CAN HELP WITH —\n• Complete Shopify store builds, rebuilds, redesigns, migrations, and launches\n• Custom Shopify themes developed from design files, wireframes, or HTML/CSS\n• Schema-driven Liquid sections, blocks, product templates, and reusable landing pages\n• Complex theme customization using Liquid, CSS, and JavaScript\n• Product pages, collections, and landing pages built for strong mobile usability and clear customer journeys\n• App integrations, troubleshooting, and lightweight custom alternatives when an app adds unnecessary cost or complexity\n• Ongoing Shopify maintenance, production debugging, performance optimization, and technical support\n• Core Web Vitals, technical SEO, structured data, indexing issues, and redirects\n\n— SELECTED SHOPIFY RESULTS —\n• Delivered a fully branded, mobile-optimized Shopify store and Squarespace migration in 10 days\n• Upgraded a Shopify theme, migrated 1,000 metaobjects, and launched with zero downtime\n• Reduced tested homepage transfer from 32.46 MB to 7.91 MB by rebuilding responsive hero-video loading\n\n— HOW I WORK —\nYou work directly with me throughout the project. I remain responsible for scoping, technical decisions, communication, and final quality.\n\nI clarify requirements, identify technical risks early, and explain trade-offs in plain English. Where appropriate, I use preview themes, version control, structured QA, backups, and rollback planning to protect the live storefront.\n\nI also build for the people who will manage the store after handoff. When useful, I provide Loom walkthroughs and clear documentation so your team can confidently operate the finished solution.\n\n— NEXT STEP —\nSend your current store URL, design files or project brief, required functionality, and target timeline. I’ll review the material and reply with the likely scope, key risks, and most practical next step.",
     "Total_earnings": 100000,
-    "Total_shopify_jobs": 90,
-    "Total_hours_worked_on-shopify": "3200+",
+    "Total_shopify_jobs": 100,
+    "Total_hours_worked_on-shopify": "3700+",
     "Badge": "Top Rated Plus",
     "Job_Success_Score": 100,
     "rate": "$79/h"
