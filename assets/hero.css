@@ -1,0 +1,28 @@
+@media (min-width: 1024px) {
+  #hero .hero-subheading {
+    margin-bottom: 2rem;
+    padding-bottom: 0;
+  }
+
+  #hero-cta-button {
+    display: block;
+    width: max-content;
+    margin-inline: auto;
+  }
+
+  #hero .hero-review {
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  #hero-cta-button {
+    display: block;
+    width: max-content;
+    margin-inline: auto;
+  }
+
+  #hero .hero-review {
+    margin-top: 1.5rem;
+  }
+}

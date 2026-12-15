@@ -1,46 +1,41 @@
 <section id="featured-services" class="section-padding bg-softWhite text-center">
-  <h2 class="section-heading-margin">Featured Services</h2>
+  <h2 class="section-heading-margin">{{ ui.servicesTitle | escape }}</h2>
   <p class="mb-10 lg:mx-20 xl:mb-20">
-    Explore my Shopify services to launch, enhance, and optimize your online presence. I handle setup, custom features,
-    and migrations, so you can focus on growth.
+    {{ ui.servicesIntro | escape }}
   </p>
   <div class="lg:flex lg:justify-between">
     {%- for servive_item in featured_services -%}
       <div class="mt-10 rounded-xl bg-white p-10 lg:flex lg:w-[28vw] lg:flex-col lg:justify-between xl:mt-0">
         <img
           class="mx-auto w-[35vw] md:w-[10vw]"
-          src="./assets/images/shopify_logo_black.webp"
+          src="/assets/images/shopify_logo_black.webp"
           alt="Shopify logo"
           loading="lazy"
         >
-        <h3 class="mb-5 mt-10 text-xl font-semibold">{{- servive_item.title -}}</h3>
+        <h3 class="mb-5 mt-10 text-xl font-semibold">{{- servive_item.title | escape -}}</h3>
         <p>
-          {{- servive_item.description -}}
+          {{- servive_item.description | escape -}}
         </p>
 
-        <h4 class="lg:mt-a my-5 text-lg font-semibold lg:mt-10">
-          Starting at $
-          {{- servive_item.price -}}
-        </h4>
+
 
         <a
           href="#contact-form"
-          class="mx-auto mb-7 block w-fit rounded-xl  bg-deepSlate p-2 font-semibold text-softWhite lg:mb-0 lg:px-6 lg:py-3 lg:text-xl"
-          >Request Quote</a
+          class="mx-auto mb-7 mt-5 block w-fit rounded-xl bg-deepSlate p-2 font-semibold text-softWhite lg:mb-0 lg:px-6 lg:py-3 lg:text-xl"
+          >{{ ui.quote | escape }}</a
         >
       </div>
     {%- endfor -%}
   </div>
   <div class="mt-10 rounded-xl bg-white p-10 lg:mx-auto lg:p-10">
-    <h3 class="mb-5 text-xl font-semibold lg:mt-0 lg:text-2xl xl:mb-1">Need something else?</h3>
+    <h3 class="mb-5 text-xl font-semibold lg:mt-0 lg:text-2xl xl:mb-1">{{ ui.moreServices | escape }}</h3>
     <p class="">
-      I’m happy to discuss any Shopify-related needs not listed here. Let’s chat about your unique goals and find the
-      perfect solution for your store.
+      {{ ui.moreServicesText | escape }}
     </p>
     <a
       href="#contact-form"
       class="mx-auto mt-5 block w-fit rounded-xl  bg-deepSlate p-2 font-semibold text-softWhite lg:mb-0 lg:px-6 lg:py-3 lg:text-xl xl:mt-5"
-      >Contact Me</a
+      >{{ ui.contactButton | escape }}</a
     >
   </div>
 </section>

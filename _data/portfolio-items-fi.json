@@ -1,0 +1,318 @@
+[
+  {
+    "title": "Decanter: Shopify-kaupan uudistus ja jatkokehitys",
+    "button_label": "Decanter",
+    "description": "Uudistin Decanterin Shopify-kaupan niin, että laajaa valikoimaa on helpompi selata ja tiimin on helpompi päivittää kauppaa. Työhön kuului 150 kokoelmapohjaa, 11 sivua, parempi haku ja suodatus, selkeämmät tuotetiedot, muokattavat tuotemerkinnät, myymäläsaatavuus ja ostoskorin parannukset. Julkaisun jälkeen kehitin kuvien latausta, arvosteluja ja mobiilinäkymiä. Ostajat saavat selkeämmät tiedot ostopäätökseen, ja kauppias voi hallita sisältöä aiempaa paremmin. Autan Decanteria edelleen korjauksissa ja jatkokehityksessä.",
+    "images": [
+      {
+        "url": "/decanter/01-decanter-homepage.webp",
+        "alt": "Decanterin etusivu tietokoneella: logo, valikko ja kauden kampanja."
+      },
+      {
+        "url": "/decanter/02-decanter-collection.webp",
+        "alt": "Decanterin Riedel-kokoelma: tuotekuvat, hinnat, suosikkimerkinnät ja ostopainikkeet."
+      },
+      {
+        "url": "/decanter/03-decanter-product.webp",
+        "alt": "Decanterin samppanjalasien tuotesivu: arviot, ostopainikkeet sekä verkko- ja myymäläsaatavuus."
+      },
+      {
+        "url": "/decanter/04-decanter-mobile.webp",
+        "alt": "Kolme Decanterin mobiilinäkymää: etusivu, tuotekuvat, kiinteä ostopalkki ja saatavuustiedot."
+      }
+    ],
+    "testimonials": [
+      {
+        "name": "Marjaana Siljander",
+        "role": "Toimitusjohtaja, Decanter Oy",
+        "approval": "approved",
+        "quote": "Jannen kanssa on ollut sujuvaa tehdä töitä verkkokauppamme uudistuksessa. Hän on ripeä, ja hänellä on vahvaa näkemystä siihen, miten kauppaa voi parantaa kokonaisuutena. Myyntihenkinen ote näkyy hänen työskentelyssään. Olemme saaneet Jannen avulla verkkokauppamme päivitettyä tähän päivään!"
+      },
+      {
+        "name": "Heta Sireni",
+        "role": "Sisältöasiantuntija, Decanter Oy",
+        "approval": "approved",
+        "quote": "Jannen kanssa työskentely arjessa on ollut helppoa. Ongelmatilanteet ratkotaan nopeasti ja Jannella on taito selittää asiat selkeästi ja ymmärrettävästi."
+      }
+    ],
+    "url": "https://decanter.fi/",
+    "active": true
+  },
+  {
+    "title": "Scented Helsinki: oman Shopify-kaupan toteutus ja avaus",
+    "button_label": "Scented Helsinki",
+    "description": "Scented Helsinki tarvitsi oman Shopify-kaupan käytettyään aiemmin yhteistä kauppaa toisen brändin kanssa. Rakensin uuden kaupan, valmistelin ja tarkistin tuotevalikoiman, liitin oman verkkotunnuksen ja autoin avaamisessa. Paransin myös Judge.me-arvosanojen ja arvostelumäärien näyttämistä. Toteutin automaattisen ennakkotilaustoiminnon, joka palauttaa tuotteen tavalliseen loppuunmyytyyn tilaan, kun ennakkotilauksen ehdot eivät enää täyty.",
+    "images": [
+      {
+        "url": "/scented-helsinki/00-scented-helsinki-hero-cover.webp",
+        "alt": "Scented Helsingin etusivu tietokoneella: logo, valikko ja kolme hajuvesipulloa kampanjakuvassa."
+      },
+      {
+        "url": "/scented-helsinki/01-scented-helsinki-store-overview.webp",
+        "alt": "Tuoksukokoelma, jossa näkyvät tuotekortit, hinnat, arviot ja ennakkotilausmerkinnät."
+      },
+      {
+        "url": "/scented-helsinki/02-scented-helsinki-product-reviews.webp",
+        "alt": "Hajuveden tuotesivu, jossa näkyvät tuoksun tiedot ja asiakasarviot."
+      },
+      {
+        "url": "/scented-helsinki/03-scented-helsinki-preorder.webp",
+        "alt": "Hajuveden tuotesivu, jossa näkyvät ennakkotilauspainike ja tilaustiedot."
+      },
+      {
+        "url": "/scented-helsinki/04-scented-helsinki-mobile.webp",
+        "alt": "Kolme mobiilinäkymää tuoksujen selaamisesta ja ostamisesta."
+      }
+    ],
+    "url": "https://scentedhelsinki.com/",
+    "active": true
+  },
+  {
+    "title": "Gladys Books & Wine: Shopify-teeman räätälöinti ja avaus 10 päivässä",
+    "button_label": "Gladys Books & Wine",
+    "description": "Vastasin Shopify-kaupan toteutuksesta yhdessä <a href='https://www.littlebigworld.co/' target='_blank' rel='noopener noreferrer' class='underline'>littlebigworldin</a> kanssa. Gladys Books & Wine on brooklyniläinen kirjakauppa ja viinibaari. Räätälöin Shapes-teeman brändin typografian ja värien mukaan, rakensin tärkeimmät sivut ja liitin mukaan Ingramin kirjatuonnin, tapahtumat, uutiskirjeen ja automatisoidun tilaustenkäsittelyn. Toimitin mobiiliin mukautuvan kaupan ja siirsin sivuston Squarespacesta Shopifyhin 10 päivässä.",
+    "images": [
+      {
+        "url": "/gladys/gladys_desktop1.webp",
+        "alt": "Gladys Books & Winen etusivu, kirjallisuusaiheinen kuvakollaasi ja kaupan nimi."
+      },
+      {
+        "url": "/gladys/gladys_desktop2.webp",
+        "alt": "Tapahtumasivu Gather with Us, jossa näkyvät tulevat lukutilaisuudet ja muut tapahtumat."
+      },
+      {
+        "url": "/gladys/gladys_desktop3.webp",
+        "alt": "Kirjakaupan tuotelistaus ja kirjojen kansikuvat."
+      },
+      {
+        "url": "/gladys/gladys_desktop4.webp",
+        "alt": "Mariame Kaban kirjan tuotesivu, jossa näkyvät kansi, hinta, kuvaus ja ostopainike."
+      },
+      {
+        "url": "/gladys/gladys_mob.webp",
+        "alt": "Gladys Books & Winen mobiilinäkymät: etusivu, tuotelistaus ja kirjan sivu."
+      }
+    ],
+    "url": "https://gladysbooksandwine.com/",
+    "active": true
+  },
+  {
+    "title": "Medik8 Cyprus: teemapäivitys ja metaobjektien siirto",
+    "button_label": "Medik8 Cyprus",
+    "description": "Päivitin Medik8 Cyprus -kaupan teeman versioon 2.1.1. Rakensin testiympäristön, loin metaobjektien määritelmät ja siirsin noin 1 000 metaobjektia Matrixifylla. Tein Liquid-korjauksia tuotesuosituksiin, maavalitsimeen ja sivun yläosaan. Julkaisu onnistui ilman käyttökatkoa.",
+    "images": [
+      {
+        "url": "/medik8/medik8_frontp.png",
+        "alt": "Medik8:n etusivu, jossa esitellään C-Tetra Advanced -seerumia."
+      },
+      {
+        "url": "/medik8/medik8_accordion.png",
+        "alt": "Press & Glow -tuotesivu: käyttötiedot, kokovaihtoehdot ja ostopainike."
+      },
+      {
+        "url": "/medik8/medik8_mob.png",
+        "alt": "Medik8:n mobiilinäkymät: etusivu, Press & Glow -kuvagalleria ja avattavat tuotetiedot."
+      },
+      {
+        "url": "/medik8/shopifymetao.png",
+        "alt": "Shopify-hallinnan metaobjektilista ja kaupan omat määritelmät."
+      },
+      {
+        "url": "/medik8/shopifyimp.png",
+        "alt": "Matrixifyn näkymä onnistuneesta 1 055 metaobjektitietueen tuonnista."
+      }
+    ],
+    "url": "https://www.medik8.com.cy/",
+    "active": true
+  },
+  {
+    "title": "Toddies Kidswear: Shopify-kaupan avaus",
+    "button_label": "Wearetoddies",
+    "description": "Rakensin Toddiesille sen ensimmäisen Shopify-lastenvaatekaupan. Toteutin sivut ja kokoelmat, tuotepaketit, omat fontit, värivalinnat, kieliversiot sekä EU:n arvonlisävero- ja toimitusasetukset. Liitin Sendcloud-palautukset, TikTok-mainokset, Judge.me-arvostelut ja Rewind-varmuuskopiot. Tein myös salasanasivun avauslaskurilla, perehdytin asiakkaan ja tuin avaamista.",
+    "images": [
+      {
+        "url": "/wearetoddies/toddie_desktop1.webp",
+        "alt": "Toddiesin etusivun kampanjakuva, jossa kaksi lasta puutarhassa."
+      },
+      {
+        "url": "/wearetoddies/toddie_desktop2.webp",
+        "alt": "Vaakasuuntainen tuotelistaus, jossa näkyvät kolme asua ja niiden hinnat."
+      },
+      {
+        "url": "/wearetoddies/toddie_desktop3.webp",
+        "alt": "Grow T-paidan tuotesivu: kuvagalleria, väri- ja kokovalinnat sekä ostopainike."
+      },
+      {
+        "url": "/wearetoddies/toddie_mob.webp",
+        "alt": "Kolme Toddiesin mobiilinäkymää: etusivu, asuesittely ja tuotesivu."
+      }
+    ],
+    "url": "https://www.medik8.com.cy/",
+    "active": true
+  },
+  {
+    "title": "Elysia Cosmetics: kosmetiikkakauppa Shopifyhin",
+    "button_label": "Elysia Cosmetics",
+    "description": "Rakensin Elysia Cosmeticsin Shopify-kaupan ja räätälöin maksullisen teeman HTML:llä, CSS:llä, JavaScriptillä ja Liquidilla. Toteutin dynaamiset tuotevaihtoehdot ja metafield-kenttiin perustuvat sisällöt, etusivun videon sekä kumppanilinkit. Viimeistelin kauppaa ja korjasin ongelmia myös julkaisun jälkeen.",
+    "images": [
+      {
+        "url": "/elysia/case_elysia1.png",
+        "alt": "Elysian etusivun kuvakaruselli, jossa näkyvät brändin logo ja kampanjakuva."
+      },
+      {
+        "url": "/elysia/case_elysia2.png",
+        "alt": "Kolme Elysian kosmetiikkatuotetta tarjouksineen, hintoineen ja arvioineen."
+      },
+      {
+        "url": "/elysia/case_elysia3.png",
+        "alt": "Liquid Foundation -tuotesivu: tuotekuva, värisävyt, määrävalinta ja ostopainikkeet."
+      },
+      {
+        "url": "/elysia/case_elysia_mob.png",
+        "alt": "Elysian mobiilinäkymät: etusivu, tuotepaketti ja meikkivoiteen tuotesivu."
+      }
+    ],
+    "url": "https://elysiacosmetics.com",
+    "active": true
+  },
+  {
+    "title": "Housumaailma: verkkokauppa ja varastosaldojen synkronointi",
+    "button_label": "Housumaailma",
+    "description": "Rakensin ja räätälöin Shopify-kaupan naisten housubrändille. Tekemäni ohjelma päivittää valmistajan varastosaldot kauppaan neljä kertaa päivässä, jotta ostaja voi tarkistaa saatavuuden ennen tilausta. Selkeä ulkoasu pitää huomion tuotteiden istuvuudessa ja tyylissä.",
+    "images": [
+      {
+        "url": "/housumaailma/housumaailma-desktop-1.webp",
+        "alt": "Housumaailman etusivu tietokoneella, kaksi mallia ja yksinkertainen valikko."
+      },
+      {
+        "url": "/housumaailma/housumaailma-desktop-2.webp",
+        "alt": "Taylor Regular Capri -housujen tuotesivu: mallikuva, koko, määrä ja ostopainikkeet."
+      },
+      {
+        "url": "/housumaailma/housumaailma-desktop-2.webp",
+        "alt": "Caprihousujen kokoelmasivu, jossa näkyvät mallit, hinnat ja mallien nimet."
+      },
+      {
+        "url": "/housumaailma/housumaailma-mobile-1.webp",
+        "alt": "Housumaailman mobiilinäkymät: etusivu, Taylor Regular Capri -tuotesivu ja caprikokoelma."
+      }
+    ],
+    "url": "https://www.housumaailma.fi/",
+    "active": true
+  },
+  {
+    "title": "Whitney Allysyn: muotikauppa pitkille naisille",
+    "button_label": "Whitney Allysyn",
+    "description": "Rakensin Shopify-kaupan pitkille naisille suunnatulle vaatebrändille yhteistyössä perustajan kanssa. Räätälöin teeman ja käytin kuvia ja videoita kokoelmien esittelyyn. Suunnittelin reitin asukuvastosta ostoskoriin niin, että tuotteisiin on helppo tutustua ja ne voi lisätä ostoskoriin vaivatta.",
+    "images": [
+      {
+        "url": "/whitney/jt_desktop_whitney1.webp",
+        "alt": "Whitney Allysynin kampanjakuva, jossa malli säätää aurinkolasejaan."
+      },
+      {
+        "url": "/whitney/jt_desktop_whitney2.webp",
+        "alt": "Elämäntyylisisältö, video ja tilaustöiden esittely."
+      },
+      {
+        "url": "/whitney/jt_desktop_whitney3.webp",
+        "alt": "Blogiosion kolme kuvallista artikkelinostoa."
+      },
+      {
+        "url": "/whitney/jt_desktop_whitney4.webp",
+        "alt": "Määräaikaisen kampanjan kuva ja muotituotteiden ruudukko."
+      },
+      {
+        "url": "/whitney/jt_desktop_whitney5.webp",
+        "alt": "Haalarin tuotesivu: kuva, väri- ja kokovalinta sekä ostopainike."
+      },
+      {
+        "url": "/whitney/jt_mobiili_whitney1.webp",
+        "alt": "Whitney Allysynin mobiilietusivu ja videokampanjan esittely."
+      }
+    ],
+    "url": "https://www.whitneyallysyn.com/",
+    "active": true
+  },
+  {
+    "title": "Mama’s Wild Child: lastenvaatekauppa ja tukkumyynti",
+    "button_label": "Mama's Wild Child",
+    "description": "Räätälöin maksullisen Shopify-teeman australialaisesta luonnosta inspiroituvalle lastenvaatebrändille. Toteutin salasanalla suojatun jälleenmyyjäalueen, jossa vähittäismyyjät voivat tehdä erätilauksia eri hintatasoilla. Kuluttajakaupan puolella säilytin leikkisän ilmeen.",
+    "images": [
+      {
+        "url": "/mamaswildchild/jt_desktop_mamaswildchild1.webp",
+        "alt": "Mama’s Wild Childin etusivu, jossa kaksi lasta meren rannalla."
+      },
+      {
+        "url": "/mamaswildchild/jt_desktop_mamaswildchild2.webp",
+        "alt": "T-paidat, haalarit, kirjat ja tekeminen omissa tuoteryhmissään."
+      },
+      {
+        "url": "/mamaswildchild/jt_desktop_mamaswildchild3.webp",
+        "alt": "Wild One -T-paidan tuotesivu, jossa näkyvät kokovalinta ja ostopainike."
+      },
+      {
+        "url": "/mamaswildchild/jt_mobiili_mamaswildchild1.webp",
+        "alt": "Mama’s Wild Childin mobiilinäkymät: etusivu, vaatekokoelma ja Wild One -tuotesivu."
+      }
+    ],
+    "url": "https://mamaswildchild.com.au/",
+    "active": true
+  },
+  {
+    "title": "Pellavakauppa: verkkokaupan siirto Shopifyhin",
+    "button_label": "pellavakauppa.fi",
+    "description": "Siirsin koko verkkokaupan paikalliselta alustalta Shopifyhin ilman käyttökatkoa. Siirsin ja tarkistin tuotteet, asiakkaat, tilaukset ja asetukset. Maksut, toimitukset ja asiakastilit toimivat kuten ennenkin, ja kaupan ylläpito on helpompaa.",
+    "images": [
+      {
+        "url": "/mimi/jt_desktop_mimi1.webp",
+        "alt": "Mimi.fi:n etusivu tietokoneella, mallikuva ja vaatekategorioiden valikko."
+      },
+      {
+        "url": "/mimi/jt_desktop_mimi2.webp",
+        "alt": "Mimi.fi:n tunikoiden ja neuleiden tuotelistaus hintoineen."
+      },
+      {
+        "url": "/mimi/jt_desktop_mimi3.webp",
+        "alt": "Sonja-pellavatunikan tuotesivu: kokovalinta, ostopainike ja noutotiedot."
+      },
+      {
+        "url": "/mimi/jt_mobiili_mimi1.webp",
+        "alt": "Mimi.fi:n mobiilinäkymät: etusivu, vaatekokoelma ja Sonja-tunikan tuotesivu."
+      }
+    ],
+    "url": "https://pellavakauppa.fi/",
+    "active": true
+  },
+  {
+    "title": "Versagora: ravintolisäkaupan toteutus",
+    "button_label": "Versagora",
+    "description": "Rakensin ravintolisäkaupan Shopifyhin ja räätälöin kaupan osiot eri näyttökokoja varten. Tuoteryhmät ja suosituimmat tuotteet on nostettu esiin, jotta ostaja löytää nopeasti tarvitsemansa. Tuotesivut tuovat hinnat, ainesosat ja käyttöohjeet selkeästi näkyviin.",
+    "images": [
+      {
+        "url": "/versagora/01_desktop_hero_versagora.webp",
+        "alt": "Ravintolisäkaupan etusivun kampanjakuva tasapainotetuista kivistä rannalla."
+      },
+      {
+        "url": "/versagora/02_desktop_versagora.webp",
+        "alt": "Suosituimmat tuotteet: monivitamiinit, sieniuute ja ashwagandha."
+      },
+      {
+        "url": "/versagora/03_desktop_versagora.webp",
+        "alt": "Urheiluravinteita esittelevä osio ja tennispelaajan kuva."
+      },
+      {
+        "url": "/versagora/04_desktop_versagora.webp",
+        "alt": "Ashwagandha-tuotesivu, jossa näkyvät tiedot, hinta ja hyödyt."
+      },
+      {
+        "url": "/versagora/05_desktop_versagora.webp",
+        "alt": "Ravintolisän käyttöohjeet ja ainesosat."
+      },
+      {
+        "url": "/versagora/06_mobiili_versagora.webp",
+        "alt": "Versagoran mobiilinäkymät: kampanjakuva, suosituimmat tuotteet ja ashwagandhan tuotesivu."
+      }
+    ],
+    "active": false
+  }
+]

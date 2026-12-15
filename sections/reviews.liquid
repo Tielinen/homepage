@@ -1,22 +1,24 @@
 <section id="reviews" class="reviews section-padding bg-frostedBlue text-center">
-  <h2 class="section-heading-margin">Reviews</h2>
+  <h2 class="section-heading-margin">{{ ui.reviewsTitle | escape }}</h2>
   <p class="lg:text mb-10 lg:mb-16 xl:mb-20">
-    Every testimonial below is a 5‑star review left by real clients on Upwork, where I’m a Top Rated Plus freelancer.<a
+    {{ ui.reviewsIntro | escape }}<a
       class=""
       target="_blank"
-      href="https://www.upwork.com/freelancers/jannetielinen?s=1017484851352698949"
-      ><img class="m-auto w-1/2 md:w-1/5 lg:w-48" src="./assets/top-rated-plus-badge.png" alt="Top rated plus badge"
+      href="https://www.upwork.com/freelancers/jannetielinen"
+      ><img class="m-auto w-1/2 md:w-1/5 lg:w-48" src="/assets/top-rated-plus-badge.png" alt="{{ ui.reviewBadge | escape }}"
     ></a>
     <a
       class="mt-5 block font-bold"
       target="_blank"
-      href="https://www.upwork.com/freelancers/jannetielinen?s=1017484851352698949"
-      ><span class="underline">See all reviews on my Upwork profile</span></a
+      href="https://www.upwork.com/freelancers/jannetielinen"
+      ><span class="underline">{{ ui.allReviews | escape }}</span></a
     >
   </p>
   <div id="js-reviews-items">
     {% assign sorted_reviews = reviews | sort: 'date' | reverse %}
     {%- for review in sorted_reviews %}
+      {% assign review_title = review.job_title | truncateWordsAt: 30 %}
+      {% assign review_excerpt = review.review | truncateWordsAt: 240 %}
       <article
         itemscope
         itemtype="http://schema.org/Review"
@@ -33,7 +35,7 @@
             itemprop="name"
             class="absolute top-1/2 w-full px-1 text-center text-sm font-semibold leading-tight lg:text-xl"
           >
-            {{- review.job_title | truncate: 30 -}}
+            {{- review_title | escape -}}
           </h6>
         </div>
 
@@ -43,15 +45,19 @@
             itemprop="reviewBody"
             class="relative mx-2 my-4 text-sm md:text-2xl"
           >
-            {{- review.review | truncate: 240 -}}
+            {{- review_excerpt | escape -}}
           </p>
+
+          {% if review_excerpt != review.review or review_title != review.job_title %}
+            {%- render './snippets/review-button', review: review, ui: ui -%}
+          {% endif %}
 
           <div class="absolute -right-3 top-full flex flex-col items-end space-y-1">
             {%- render './snippets/quotes-end.svg.liquid', classes: '' -%}
 
             <span class="text-right">
               {{- review.reviewer_job_title -}}
-              <time class="block" datetime="{{ review.date }}">{{- review.date | date: '%b %Y' -}}</time>
+              <time class="block" datetime="{{ review.date }}">{{- review.date | reviewMonth: ui.language, false -}}</time>
             </span>
           </div>
         </div>

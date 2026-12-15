@@ -1,0 +1,12 @@
+<button
+  type="button"
+  class="review-dialog-trigger"
+  aria-haspopup="dialog"
+  aria-controls="review-dialog"
+  data-review-title="{{ review.job_title | escape }}"
+  data-review-body="{{ review.review | escape }}"
+  data-review-source="{{ review.reviewer_job_title | escape }}, {{ review.date | reviewMonth: ui.language, true }}"
+  hidden
+>
+  {{ ui.readReview | escape }}<span class="sr-only">: {{ review.job_title | escape }}</span>
+</button>

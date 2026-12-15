@@ -1,8 +1,7 @@
 <section id="services" class="my-6 text-center md:text-left lg:mb-20 lg:mr-10">
-  <h2 class="section-heading-margin mx-8 mb-4 lg:ml-10 lg:text-2xl xl:text-3xl">Working With Me</h2>
+  <h2 class="section-heading-margin mx-8 mb-4 lg:ml-10 lg:text-2xl xl:text-3xl">{{ ui.workTitle | escape }}</h2>
   <p class="mx-8 mb-8 lg:mx-0 lg:ml-10">
-    I believe in a personalized approach to each project. By focusing on your unique needs, I ensure a seamless and
-    productive partnership that leads to outstanding results.
+    {{ ui.workIntro | escape }}
   </p>
   {%- for description_object in service_descriptions -%}
     {%- render './snippets/service-description.liquid',
@@ -14,6 +13,6 @@
   <a
     href="#contact-form"
     class="mx-auto mb-7 block w-fit rounded-xl bg-deepSlate p-2  font-semibold text-softWhite md:text-base lg:hidden"
-    >Contact Me</a
+    >{{ ui.contactButton | escape }}</a
   >
 </section>

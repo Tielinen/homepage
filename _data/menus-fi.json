@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Sivustolla",
+    "dropdown": false,
+    "items": [
+      {
+        "title": "Etusivu",
+        "link": "#"
+      },
+      {
+        "title": "Esittely",
+        "link": "#about"
+      },
+      {
+        "title": "Asiakastyöt",
+        "link": "#portfolio"
+      },
+      {
+        "title": "Arviot",
+        "link": "#reviews"
+      },
+      {
+        "title": "Yhteystiedot",
+        "link": "#contact-form"
+      }
+    ]
+  },
+  {
+    "name": "Muualla verkossa",
+    "dropdown": true,
+    "items": [
+      {
+        "title": "Upwork",
+        "link": "https://www.upwork.com/freelancers/jannetielinen"
+      },
+      {
+        "title": "LinkedIn",
+        "link": "https://www.linkedin.com/in/jannetielinen/"
+      },
+      {
+        "title": "Facebook",
+        "link": "https://www.facebook.com/janne.tielinen"
+      }
+    ]
+  }
+]

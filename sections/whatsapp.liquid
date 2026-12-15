@@ -1,7 +1,7 @@
 <a
-  href="https://wa.me/358452534848?text=Hi%20Janne!%20I%20found%20your%20site%20and%20need%20help%20launching%20my%20Shopify%20store.%20Could%20we%20set%20up%20a%20quick%20call%20to%20discuss%20timelines%20and%20budget?%20Thanks!"
+  href="https://wa.me/358452534848?text={{ ui.whatsAppText | url_encode }}"
   target="_blank"
-  aria-label="Chat on WhatsApp"
+  aria-label="{{ ui.whatsApp | escape }}"
   class="
     group fixed bottom-5 left-1/2 z-10 inline-flex -translate-x-1/2
     transform lg:left-auto lg:right-5 lg:transform-none
@@ -10,13 +10,13 @@
   <!-- default (green) -->
   <img
     src="/assets/images/WhatsAppButtonGreenSmall.webp"
-    alt="Chat on WhatsApp"
+    alt="{{ ui.whatsApp | escape }}"
     class="block group-hover:hidden"
   >
   <!-- hover (white) -->
   <img
     src="/assets/images/WhatsAppButtonWhiteSmall.webp"
-    alt="Chat on WhatsApp"
+    alt="{{ ui.whatsApp | escape }}"
     class="hidden group-hover:block"
   >
 </a>

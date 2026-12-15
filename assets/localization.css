@@ -1,0 +1,15 @@
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.site-language-link {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+.site-language-link.is-preferred {
+  border-radius: 0.125rem;
+  background: #e1e9f2;
+  box-shadow: 0 0 0 0.2rem #e1e9f2;
+  font-weight: 600;
+}

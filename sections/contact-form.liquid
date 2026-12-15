@@ -1,7 +1,7 @@
 <section id="contact-form" class="p-10 lg:py-20">
-  <h2 class="section-heading-margin text-center">Get in Touch</h2>
+  <h2 class="section-heading-margin text-center">{{ ui.contactTitle | escape }}</h2>
   <p class="mb-14 leading-snug lg:mx-auto lg:mb-8 lg:w-2/3 lg:text-center xl:mb-12">
-    Have a question or want to work together? Fill out the form below, and I'll get back to you as soon as possible.
+    {{ ui.contactIntro | escape }}
   </p>
   <form
     action="https://formsubmit.co/8ff01a82068cb3452aa2de06188362d0"
@@ -14,7 +14,8 @@
       type="text"
       id="name"
       name="name"
-      placeholder="Name"
+      placeholder="{{ ui.name | escape }}"
+      aria-label="{{ ui.name | escape }}"
       required
     >
     <input
@@ -22,14 +23,16 @@
       type="email"
       id="email"
       name="email"
-      placeholder="example@email.fi"
+      placeholder="{{ ui.emailExample | escape }}"
+      aria-label="{{ ui.emailLabel | escape }}"
       required
     >
     <textarea
       class="{{ input_classes }} xl:mb-10"
       id="message"
       name="message"
-      placeholder="Your Message"
+      placeholder="{{ ui.message | escape }}"
+      aria-label="{{ ui.message | escape }}"
       rows="9"
       required
     ></textarea>
@@ -43,7 +46,7 @@
       type="submit"
       class="m-auto grow-0 rounded-xl bg-deepSlate px-12 py-5 text-softWhite lg:mr-0 lg:text-2xl lg:font-semibold"
     >
-      Send Message
+      {{ ui.send | escape }}
     </button>
   </form>
 </section>

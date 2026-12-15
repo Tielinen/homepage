@@ -1,9 +1,6 @@
 <section id="portfolio" class="bg-frostedBlue p-10 text-center lg:py-20">
-  <h2 class="section-heading-margin">My Portfolio</h2>
-  <p class="mb-10 xl:mb-20">
-    View a comprehensive collection of my projects that demonstrate my technical skills, creativity, and dedication to
-    providing exceptional service.
-  </p>
+  <h2 class="section-heading-margin">{{ ui.portfolioTitle | escape }}</h2>
+  <p class="mb-10 xl:mb-20">{{ ui.portfolioIntro | escape }}</p>
   <div class="lg:mx-7 lg:grid lg:grid-cols-3 lg:gap-7">
     {%- assign portfolios_rendered = 0 -%}
     {%- for portfolio_item in portfolio_items -%}
@@ -17,14 +14,14 @@
           <div class="mb-5">
             <img
               class="js-open-modal cursor-pointer rounded-xl bg-deepSlate p-1"
-              src="./assets/portfolio-images{{- portfolio_item.images[0].url -}}"
+              src="/assets/portfolio-images{{- portfolio_item.images[0].url -}}"
               alt="{{- portfolio_item.images[0].alt -}}"
               loading="lazy"
             >
           </div>
           <button class="js-open-modal mb-5 w-full rounded-xl bg-deepSlate py-2 text-lg font-semibold text-softWhite">
             {% comment %} {{- portfolio_item.button_label -}} {% endcomment %}
-            View More
+            {{ ui.viewMore | escape }}
           </button>
 
           <h3 class="mb-2.5 text-left text-lg font-semibold">{{- portfolio_item.title -}}</h3>
@@ -48,7 +45,7 @@
                     <div class="px-2.5">
                       <img
                         class="rounded-xl bg-transparent"
-                        src="./assets/portfolio-images{{- image.url -}}"
+                        src="/assets/portfolio-images{{- image.url -}}"
                         alt="{{- image.alt -}}"
                         loading="lazy"
                       >
@@ -59,6 +56,31 @@
             </div>
             <h4 class="mb-4 px-2.5 text-2xl lg:px-6">{{- portfolio_item.title -}}</h4>
             <p class="px-2.5 lg:px-6">{{- portfolio_item.description -}}</p>
+            {% if portfolio_item.button_label == 'Decanter' and portfolio_item.url != blank %}
+              <p class="mt-4 px-2.5 lg:px-6">
+                <a class="underline" href="{{ portfolio_item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ ui.visitDecanter | escape }}</a>
+              </p>
+            {% endif %}
+            {% assign testimonials = portfolio_item.testimonials %}
+            {% unless show_pending_testimonials %}
+              {% assign testimonials = testimonials | where: 'approval', 'approved' %}
+            {% endunless %}
+            {% if testimonials.size > 0 %}
+              <section class="px-2.5 lg:px-6" style="margin-top: 1.5rem" aria-label="{{ ui.testimonials | escape }}">
+                <h5 class="mb-4 text-xl font-semibold">{{ ui.decanterSays | escape }}</h5>
+                {% for testimonial in testimonials %}
+                  <figure class="mb-5 rounded-xl bg-frostedBlue p-5 last:mb-0">
+                    <blockquote class="italic">
+                      <p>{{ testimonial.quote | escape }}</p>
+                    </blockquote>
+                    <figcaption class="mt-3 text-sm">
+                      <strong>{{ testimonial.name | escape }}</strong><br>
+                      {{ testimonial.role | escape }}
+                    </figcaption>
+                  </figure>
+                {% endfor %}
+              </section>
+            {% endif %}
           </div>
         </div>
         {%- assign portfolios_rendered = portfolios_rendered | plus: 1 -%}
@@ -67,7 +89,7 @@
   </div>
   {%- if portfolio_items.size > 3 -%}
     <div id="js-portfolio-load-more" class="bg-frostedBlue text-center">
-      <button class="large-button">See More Work</button>
+      <button class="large-button">{{ ui.seeMore | escape }}</button>
     </div>
   {%- endif -%}
 </section>

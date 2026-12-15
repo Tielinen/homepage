@@ -1,0 +1,53 @@
+.review-dialog {
+  box-sizing: border-box;
+  width: min(42rem, calc(100% - 2rem));
+  max-height: min(85vh, 48rem);
+  margin: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 0;
+  border-radius: 0.75rem;
+  background: #fff;
+  color: #242f36;
+  text-align: left;
+}
+
+.review-dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.review-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.review-dialog-actions button,
+.review-dialog-trigger {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.review-dialog-trigger {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.review-dialog h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+#review-dialog-body {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+#review-dialog-source {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+}

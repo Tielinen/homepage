@@ -1,0 +1,98 @@
+{%- assign ui = site-copy[locale] -%}
+{%- assign active_menus = menus -%}
+{%- assign active_services = featured-services -%}
+{%- assign active_descriptions = service-descriptions -%}
+{%- assign active_portfolio = portfolio-items -%}
+{%- assign active_reviews = upwork-profile.reviews -%}
+{%- if locale == 'fi' -%}
+  {%- assign active_menus = menus-fi -%}
+  {%- assign active_services = featured-services-fi -%}
+  {%- assign active_descriptions = service-descriptions-fi -%}
+  {%- assign active_portfolio = portfolio-items-fi -%}
+  {%- assign active_reviews = reviews-fi -%}
+{%- endif -%}
+<!doctype html>
+<html lang="{{ ui.language }}" class="scroll-smooth">
+  <head>
+    <link rel="preload" as="font" href="/assets/Montserrat-VariableFont_wght.ttf" type="font/ttf" crossorigin>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+      name="description"
+      content="{{ ui.metaDescription | escape }}"
+    >
+
+    <meta property="og:title" content="{{ ui.shareTitle | escape }}">
+    <meta
+      property="og:description"
+      content="{{ ui.shareDescription | escape }}"
+    >
+    <meta property="og:image" content="https://tielinen.pro/assets/images/preview-1200x630.png">
+    <meta property="og:url" content="{{ ui.url }}">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="/assets/favicon_512x512.png" type="image/x-icon">
+
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/images/online_store_screenshots-w320px.webp"
+      imagesrcset="/assets/images/…-w162px.webp 162w, /assets/images/…-w320px.webp 320w"
+      imagesizes="(max-width:480px) 320px"
+      media="(max-width:480px)"
+    >
+
+    <link rel="stylesheet" href="/assets/flickity.css">
+    <link href="/assets/flickity-fade.css" rel="stylesheet">
+    <link href="/assets/tailwind.css" rel="stylesheet">
+    <link href="/assets/review-dialog.css" rel="stylesheet">
+    <link href="/assets/hero.css" rel="stylesheet">
+
+    <script src="/settings.js" defer></script>
+    <script src="/assets/imagesloaded.pkgd.min.js" defer></script>
+    <script src="/assets/flickity.pkgd.min.js" defer></script>
+    <script src="/assets/script.js" defer></script>
+    <script src="/assets/review-dialog.js" defer></script>
+    <script src="/assets/language-preference.js" defer></script>
+
+    <link rel="canonical" href="{{ ui.url }}">
+    <link rel="alternate" hreflang="en" href="https://tielinen.pro/">
+    <link rel="alternate" hreflang="fi" href="https://tielinen.pro/fi/">
+    <link rel="alternate" hreflang="x-default" href="https://tielinen.pro/">
+    <link rel="stylesheet" href="/assets/localization.css">
+    <title>{{ ui.metaTitle | escape }}</title>
+    <meta name="business-profile-verification" content="B_h4GUh3HTm0Oe1CADvvSB2hHvD8mHVuOu-Wi-uGKkg">
+  </head>
+  <body class="m-auto overflow-x-hidden bg-softWhite font-montserrat text-base text-deepSlate lg:text-lg">
+    {%- render './sections/header', menus: active_menus, ui: ui -%}
+    <main>
+      {%- assign featured_review = active_reviews | where: 'date', '2021-10-14' | first -%}
+      {%- render './sections/hero', featured_review: featured_review, ui: ui -%}
+      {%- render './sections/about', ui: ui -%}
+
+      <div class="lg:flex lg:flex-row-reverse">
+        {%- render './sections/video', ui: ui -%}
+        {%- render './sections/services', service_descriptions: active_descriptions, ui: ui -%}
+      </div>
+      {%- render './sections/reviews', reviews: active_reviews, ui: ui -%}
+      {%- render './sections/featured-services', featured_services: active_services, ui: ui -%}
+      {%- render './sections/portfolio', portfolio_items: active_portfolio, show_pending_testimonials: showPendingTestimonials, ui: ui -%}
+      {%- render './sections/contact-form', ui: ui -%}
+    </main>
+    <dialog id="review-dialog" class="review-dialog" aria-labelledby="review-dialog-title">
+      <form method="dialog" class="review-dialog-actions">
+        <button type="submit" autofocus>{{ ui.close | escape }}</button>
+      </form>
+      <h2 id="review-dialog-title"></h2>
+      <p id="review-dialog-body"></p>
+      <p id="review-dialog-source">
+        <span id="review-dialog-attribution"></span> {{ ui.onUpwork | escape }}
+        <a class="underline" href="https://www.upwork.com/freelancers/jannetielinen" target="_blank" rel="noopener noreferrer" aria-label="{{ ui.upworkAria | escape }}">Upwork</a>
+      </p>
+    </dialog>
+    {%- render './sections/footer', menus: active_menus, ui: ui -%}
+    {%- render './sections/whatsapp', ui: ui -%}
+  </body>
+</html>
