@@ -21,6 +21,14 @@
         "alt": "Three mobile Decanter views showing the homepage, product gallery, sticky buy bar, store availability and delivery information."
       }
     ],
+    "testimonials": [
+      {
+        "name": "Marjaana Siljander",
+        "role": "Managing Director, Decanter Oy",
+        "quote": "Working with Janne on our online store redesign has been easy. He works quickly and has a good eye for how to improve the store as a whole. He keeps sales in mind throughout the work. With Janne’s help, we’ve brought our online store up to date.",
+        "approval": "approved"
+      }
+    ],
     "url": "https://decanter.fi/",
     "active": true
   },
